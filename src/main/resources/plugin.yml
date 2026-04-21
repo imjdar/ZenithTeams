@@ -1,0 +1,6 @@
+name: ZenithTeams
+version: '${version}'
+
+main: com.jdar.zenithTeams.ZenithTeams
+api-version: '1.21.1'
+load: POSTWORLD
