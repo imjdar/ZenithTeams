@@ -10,6 +10,11 @@ repositories {
 
 dependencies {
     compileOnly("io.papermc.paper:paper-api:1.21.1-R0.1-SNAPSHOT")
+    // Jedis:
+    implementation("redis.clients:jedis:5.1.0")
+
+    // Jackson: To serialize the data
+    implementation("com.fasterxml.jackson.core:jackson-databind:2.17.0")
 }
 
 java {

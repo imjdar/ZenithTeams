@@ -1,0 +1,19 @@
+# ZenithTeams - Configuration
+# ---------------------------
+
+# Persistence Mode: STANDALONE (Local/Essential) or NETWORK (Redis)
+storage-mode: STANDALONE
+
+# Redis Settings (Only used if storage-mode is NETWORK)
+redis:
+  host: "localhost"
+  port: 6379
+  password: ""
+  timeout: 2000
+  use-ssl: false
+
+# Team Defaults
+teams:
+  max-members: 5
+  allow-friendly-fire: false
+  tracking-refresh-rate: 20

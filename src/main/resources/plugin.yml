@@ -1,6 +1,6 @@
 name: ZenithTeams
-version: '${version}'
-
+version: '1.0-SNAPSHOT'
 main: com.jdar.zenithTeams.ZenithTeams
-api-version: '1.21.1'
-load: POSTWORLD
+api-version: '1.21'
+author: JDAR
+description: Advanced team management framework with hybrid Redis/PDC persistence.
